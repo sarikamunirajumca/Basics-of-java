@@ -1,0 +1,41 @@
+                                            OOPS
+Object.
+Class.
+Abstract.
+Encapsulation.
+Polymorphism.
+Collection.
+Inheritance.
+
+Object - An object is an instance of a class . It represents a real-world entity and has its own data and behavior
+Class - A class is a blueprint or template for creating objects . It defines attributes (variables) and methods (functions) that describe the behavior and state of the objects.
+Abstract - Abstraction means hiding complex implementation details and showing only the essential features to the user.
+Encapsulation - Encapsulation is the process of binding data (variables) and methods into a single unit (class), and restricting direct access using access modifiers like private, public, etc.
+Polymorphism - Polymorphism means “many forms.” It allows one name to be used for different behaviors based on context.
+Collection - A Collection in Java is a framework that provides classes and interfaces to store and manage groups of objects efficiently.
+Inheritance - Inheritance allows one class to acquire the properties and methods of another class . It helps in code reuse and creating hierarchical relationships.
+
+Graph Traversal Algorithms :
+Breadth First Search (BFS) - Explores graph level by level using a Queue.
+    Time Complexity : O(V + E)
+Depth First Search (DFS) - Explores graph depth-wise using Recursion or Stack.
+    Time Complexity : O(V + E)
+
+Shortest Path Algorithms :
+Dijkstra’s Algorithm - Finds shortest path from source to all vertices,  Works for non-negative weights
+                 Data Structure: Priority Queue
+                 Time Complexity: O((V + E) log V)
+Bellman-Ford Algorithm - Handles negative weights , Can detect negative cycles
+       Time Complexity: O(V × E)
+Floyd-Warshall Algorithm - Finds shortest paths between all pairs
+    Time Complexity: O(V³)
+
+Minimum Spanning Tree (MST) : A spanning tree that connects all vertices with minimum cost.
+Kruskal’s Algorithm -  Sort edges by weight , Add edges avoiding cycles
+        Time Complexity: O(E log E)
+Prim’s Algorithm - Starts from a vertex , Grows tree by minimum edge
+    Time Complexity: O(E log V)
+Topological Sorting - Linear ordering of vertices in a DAG ,For every directed edge u → v, u comes before v
+
+Linked list :
+    
